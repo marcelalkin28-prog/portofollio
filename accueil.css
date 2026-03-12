@@ -1,0 +1,30 @@
+body{
+    background:linear-gradient(to left, rgb(41, 80, 56) , rgb(41, 39, 40) );
+}
+.mar{
+    border-radius: 50%;
+    width: 180px;
+    margin-left:42%;
+    
+}
+h1{
+color: #ffffff;
+text-align: center;
+}
+h2{
+   color: #ffffff; 
+   text-align: center;
+}
+button{
+   margin-left:42%;
+   color: rgb(red, green, blue); 
+   border-radius: 20px;
+   height: 30px;
+   width: 150px;
+   font-family: serif;
+
+}
+button:hover{
+    background-color: rgb(29, 20, 36);
+    
+}

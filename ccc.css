@@ -1,0 +1,13 @@
+body{
+    background:linear-gradient(to left, rgb(41, 80, 56) , rgb(41, 39, 40) );
+}
+h1{
+    color: #7a8137;
+    margin-top: 15%;
+text-align: center;
+color: #ffffff;
+}
+p{
+    color: #ffffff;
+    text-align: center;
+}
